@@ -10,7 +10,7 @@ In the Operating Systems Basics module, I learned how an operating system (OS) w
 For cybersecurity, understanding operating systems is super important because every attack—whether it is a virus, a stolen password, or a hacker trying to gain admin access—happens inside an OS environment. By learning how privilege levels separate normal apps from the core system, how file permissions work, and how basic security tools like Windows Security and user authentication protect a machine, I now have a much clearer picture of how attackers break into systems and how defenders lock them down.
 
 
-# 2. Important Concepts (7 Concepts Covered)
+# 2. Important Concepts 
 
 1. Operating System (OS) & Its Core Duties:
 An OS (like Windows, Linux, Android, or macOS) is the main software that manages all the hardware and runs our apps without letting them crash into each other. Its five main jobs are Process Management (sharing CPU time), Memory Management (giving RAM to apps), File System Management, User Management, and Device Management. Example: Just like an air traffic controller keeps airplanes from colliding at an airport, the OS lets me browse the web, play music, and download files at the same time smoothly.
@@ -38,26 +38,22 @@ Windows includes native tools to monitor and protect the system without needing 
 
 
 
-# 3. Practical Relevance (4 Real-World Examples)
+# 3. Practical Relevance 
 
-1. Investigating Servers Quickly Using the Linux CLI:
-In real-world IT and cybersecurity jobs, most cloud and web servers do not have a graphical desktop (they are "headless"). System administrators connect remotely using SSH and run commands like uname -a, df -h, and whoami to check the server's OS version, available storage, and active permissions within seconds.
-
-
-2. Troubleshooting Slow Computers with Task Manager:
+1. Troubleshooting Slow Computers with Task Manager:
 When an office computer freezes or slows down, IT support technicians open Task Manager to inspect the Processes and Performance tabs. This lets them spot which background program is eating up 100% of the CPU or RAM and end that specific task without restarting the entire PC.
 
 
-3. Enforcing the Principle of Least Privilege in Companies:
+2. Enforcing the Principle of Least Privilege in Companies:
 Organizations apply User Management and File Permissions so employees only have access to the folders they actually need for their job. For instance, the accounting team can edit payroll spreadsheets, while interns only have standard accounts and cannot install unapproved software or view confidential HR folders.
 
 
-4. Running Targeted Malware Scans on Suspicious Downloads:
+3. Running Targeted Malware Scans on Suspicious Downloads:
 When an employee downloads an unknown file or plugs in an external USB drive, security analysts use Windows Security's Custom Scan feature to scan that specific folder immediately, catching test signatures or threats before they spread to the rest of the network.
 
 
 
-# 4. Security Implications (5 Security Considerations)
+# 4. Security Implications 
 
 1. Weak Passwords & Poor Password Habits:
 Using predictable passwords like 123456, abc123, dragon, or keyboard patterns like qwertyuiop makes it very easy for attackers to guess their way into an account. Writing passwords on sticky notes near a monitor is just as dangerous. Strong, unique passwords combined with multi-factor authentication (like a fingerprint or SMS code) are essential to prevent unauthorized logins.
