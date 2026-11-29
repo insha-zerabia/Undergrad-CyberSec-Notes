@@ -47,10 +47,43 @@ Loops let a program repeat the same block of code multiple times until a specifi
 A database organizes large amounts of data into spreadsheet-like tables made of columns (types of data, like drink name or price) and rows (individual records). SQL (Structured Query Language) is used to ask questions of the database using keywords like SELECT (choose columns), FROM (choose the table), WHERE (filter rows), and ORDER BY (sort results).
 
 
+# 3. Practical Relevance (4 Real-World Examples)
+
+1. Identifying Real File Types in Forensics (Magic Bytes):
+Security analysts frequently inspect suspicious files using hex editors to check their starting hexadecimal bytes (known as file signatures). Even if someone renames a virus to image.png, checking that the file actually starts with the PNG signature 89 50 4E 47 confirms whether it is a genuine image or a disguised executable.
 
 
+2. Preventing Garbled Text Across Global Websites:
+Modern web developers configure their websites and databases to use UTF-8 encoding so users from different countries can read English, Arabic, Japanese, and emojis on the exact same page without seeing broken symbols or gibberish (Ã©Ã¢â€).
 
 
+3. Automating Security Tasks with Python & JavaScript:
+Cybersecurity professionals use Python to write quick automation scripts—such as scanning logs or checking lists of IP addresses—while web developers use JavaScript (both in browsers and on servers with Node.js) to validate user inputs on login and registration forms.
+
+
+4. Querying Business and Security Logs with SQL:
+Companies store millions of customer orders, employee logins, and system events inside SQL databases. Analysts run SELECT, WHERE, and ORDER BY queries to quickly pull specific records—such as finding all failed login attempts for a specific user or sorting transactions by highest value.
+
+# 4. Security Implications (5 Security Considerations)
+
+1. SQL Injection (SQLi) Attacks:
+Because websites use SQL queries to fetch user data from databases, poorly coded login forms can allow attackers to type malicious SQL commands into an input box. If the application does not validate user input properly, hackers can bypass authentication, read private database tables, or delete records.
+
+
+2. Unicode Look-Alike Phishing (Homograph Attacks):
+Because Unicode contains thousands of characters from different alphabets, attackers can register fake website domains using foreign letters that look identical to English letters (for example, replacing a Latin "a" with a Cyrillic "а"). Users think they are visiting a trusted website, but their passwords get sent to the attacker.
+
+
+3. Encoding Bypass Against Security Filters:
+If a web application firewall checks user input using one character encoding while the back-end server decodes it using another, attackers can disguise malicious payloads in hexadecimal or alternative encodings to sneak past security filters unnoticed.
+
+
+4. Malicious Client-Side JavaScript (Cross-Site Scripting / XSS):
+Since JavaScript runs directly inside a victim's web browser, if a website fails to sanitize user comments or inputs, an attacker can inject malicious JavaScript that steals session cookies or redirects users to phishing pages.
+
+
+5. Infinite Loops & Resource Exhaustion:
+In programming, writing a while loop without a proper stopping condition (or failing to validate user inputs with if checks) can cause a program to run forever, consuming 100% of the server's CPU and memory and crashing the service (Denial of Service).
 
 
 
