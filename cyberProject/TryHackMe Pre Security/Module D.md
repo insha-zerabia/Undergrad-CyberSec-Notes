@@ -9,3 +9,8 @@
 
 # Room 3 - Python : Simple Demo
 <img width="1918" height="976" alt="image" src="https://github.com/user-attachments/assets/fe2f3c20-9466-43f8-926f-994565263eb8" />
+
+
+on TryHackMe, only first Task of this room was available for free tier, so the rest of the tasks,i completed them on medium.com
+
+<img width="1918" height="966" alt="image" src="https://github.com/user-attachments/assets/87449b9d-6f75-4cc5-8c26-38bfecab8fb5" />
