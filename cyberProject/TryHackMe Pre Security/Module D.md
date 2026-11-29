@@ -25,3 +25,4 @@ from medium.com
 
 # Room 5 - Database SQL Basics
 <img width="1918" height="1030" alt="image" src="https://github.com/user-attachments/assets/25911e79-8515-4ecc-ba65-c6e8ba2ade6d" />
+from medium.com
