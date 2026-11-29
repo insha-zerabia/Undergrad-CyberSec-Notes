@@ -14,3 +14,9 @@
 on TryHackMe, only first Task of this room was available for free tier, so the rest of the tasks,i completed them on medium.com
 
 <img width="1918" height="966" alt="image" src="https://github.com/user-attachments/assets/87449b9d-6f75-4cc5-8c26-38bfecab8fb5" />
+
+
+
+# Room 4 - JavaScript : Simple Demo
+<img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/5d25adc7-0790-4e05-80fc-79b55bbc6165" />
+from medium.com
