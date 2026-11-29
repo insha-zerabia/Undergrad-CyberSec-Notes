@@ -12,3 +12,9 @@
 <img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/cd986339-194e-4dcb-b716-c2017ffe2926" />
 only task 1 is available for free tier ..remaining tasks are done on MEDIUM.COM
 <img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/63a779d4-7e8e-44fb-a38e-4fb1ce354396" />
+
+
+# Room 4 - Packets & Frames
+<img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/1bee12e7-9807-4418-991d-fd74a7f12509" />
+
+from medium.com
