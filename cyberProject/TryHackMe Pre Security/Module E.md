@@ -18,3 +18,6 @@ only task 1 is available for free tier ..remaining tasks are done on MEDIUM.COM
 <img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/1bee12e7-9807-4418-991d-fd74a7f12509" />
 
 from medium.com
+
+# Room 5 - Extending your network
+<img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/b92b06a4-258d-4008-8323-2a8c8d51114f" />
