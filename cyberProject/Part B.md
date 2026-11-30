@@ -134,3 +134,10 @@ OpenSSH 10.5p1 is exposed on TCP port 22. While SSH encrypts traffic, leaving SS
 Running nmap -sV successfully retrieved exact software versions (OpenSSH 10.5p1 Debian 1, Apache httpd 2.4.69) and the OS family (Linux). Attackers use this version disclosure to search public vulnerability databases (CVEs) for exploits targeting those specific versions, highlighting why administrators should keep services updated, disable unused services, and restrict unnecessary banner details.
 
 
+
+
+# Practical Task 3
+
+## Part C
+
+<img width="1918" height="825" alt="image" src="https://github.com/user-attachments/assets/18fd9c48-e782-4c7d-b2ea-585401a8a5e7" />
