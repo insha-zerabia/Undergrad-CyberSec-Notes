@@ -51,3 +51,9 @@
 
 <img width="887" height="711" alt="image" src="https://github.com/user-attachments/assets/d5d5ca7a-f423-4d60-9e3e-e105820ab7ff" />
 
+
+
+- to see Basic system information 
+<img width="1101" height="128" alt="image" src="https://github.com/user-attachments/assets/f2ff1a39-3928-45ce-b6d1-9e9863edb5b8" />
+
+
