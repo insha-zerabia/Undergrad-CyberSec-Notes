@@ -1,3 +1,5 @@
+# Practical Task 1
+
 # Linux activities
 
 <img width="1918" height="996" alt="image" src="https://github.com/user-attachments/assets/fb57b9c2-846d-478b-9f35-3bef4f22ed93" />
@@ -56,8 +58,16 @@
 - to see Basic system information 
 <img width="1101" height="128" alt="image" src="https://github.com/user-attachments/assets/f2ff1a39-3928-45ce-b6d1-9e9863edb5b8" />
 
+
 - Basic Windows security settings explore
 
 
 <img width="1206" height="958" alt="image" src="https://github.com/user-attachments/assets/801f5cf9-e6c6-4fc5-a1a3-99315b944a5c" />
+
+
+
+# Practical Task 2
+
+
+<img width="1918" height="1055" alt="image" src="https://github.com/user-attachments/assets/9536f139-7a83-43ce-9002-8fe3c55ba7ca" />
 
