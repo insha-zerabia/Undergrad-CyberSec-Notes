@@ -85,5 +85,9 @@ Ignoring browser warnings about expired certificates or certificates signed by u
 
 
 # Room 1 - The CIA Triad
+<img width="1918" height="971" alt="image" src="https://github.com/user-attachments/assets/da1c32c7-10a8-4ec6-a51a-f26131a6fb43" />
+
 
 # Room 2 - Cryptography Concepts
+<img width="1918" height="966" alt="image" src="https://github.com/user-attachments/assets/d61d5813-357a-4ad3-80fd-a30b7c6770a1" />
+
