@@ -15,3 +15,20 @@
 
 
 <img width="1918" height="791" alt="image" src="https://github.com/user-attachments/assets/11ec8d6a-b552-44ed-891a-d5f0d63d3276" />
+
+
+# Windows Activities
+
+<img width="1066" height="1077" alt="image" src="https://github.com/user-attachments/assets/e88f954c-3c87-4ff7-bc15-8d9b63f28c6d" />
+
+
+
+<img width="985" height="857" alt="image" src="https://github.com/user-attachments/assets/f26c7045-223f-44a2-8023-ba99de1bc38f" />
+
+
+
+
+<img width="1407" height="1078" alt="image" src="https://github.com/user-attachments/assets/7066dbe0-7a1c-4e45-9e3d-63bc3bdfcbd8" />
+
+
+
