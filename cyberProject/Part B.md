@@ -56,4 +56,8 @@
 - to see Basic system information 
 <img width="1101" height="128" alt="image" src="https://github.com/user-attachments/assets/f2ff1a39-3928-45ce-b6d1-9e9863edb5b8" />
 
+- Basic Windows security settings explore
+
+
+<img width="1206" height="958" alt="image" src="https://github.com/user-attachments/assets/801f5cf9-e6c6-4fc5-a1a3-99315b944a5c" />
 
